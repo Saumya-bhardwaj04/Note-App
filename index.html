@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Note App</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="app">
+            <header class="app__header">
+                <div class="app__title">
+                    <h1>Note App</h1>
+                    <p class="app__subtitle">Write notes with Markdown preview. Stored in your browser.</p>
+                </div>
+                <div class="app__actions">
+                    <button id="btn" class="btn btn--primary" type="button">Add Note</button>
+                    <div class="theme" aria-label="Theme colors">
+                        <span class="theme__label">Theme</span>
+                        <div class="theme__swatches" role="group" aria-label="Choose theme">
+                            <button class="theme__swatch" type="button" data-theme="caramel" aria-label="Caramel"></button>
+                            <button class="theme__swatch" type="button" data-theme="moss" aria-label="Moss"></button>
+                            <button class="theme__swatch" type="button" data-theme="wine" aria-label="Wine"></button>
+                            <button class="theme__swatch" type="button" data-theme="slate" aria-label="Slate"></button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main id="allNote" class="notes" aria-live="polite">
+                <!-- <div class="singleNote">
+                    <div>
+                        <button class="editBtn">Edit</button>
+                        <button class="removeBtn">Remove</button>
+                    </div>
+                    <div>
+                        <div class="note hidden" id="div"></div>
+                        <textarea name="" class="note" id="txtA"></textarea>
+                    </div>
+                    <div class="date">23/5/2034</div>
+                </div> -->
+            </main>
+        </div>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/3.0.7/marked.min.js"></script>
+        <script src="index.js"></script>
+    </body>
+</html>
